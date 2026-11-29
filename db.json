@@ -1,0 +1,112 @@
+{
+  "passeios": [
+    {
+      "local": "Maldivas",
+      "descricao": "Vôo artístico e performático ao som de clássicos do gênero 'Blues'  ",
+      "tipoAviao": "A Jato",
+      "tempo": 251,
+      "preco": 4500,
+      "imagem": "https://lh3.googleusercontent.com/grass-cs/AABkmLePLTjQshfjyD7zQx6dJeAGY-8ZbVUGXZN8QekIeWRVrrhI7TeuIU8zbE1ZTk1NjyRYJE0in6gJ8BcgzvJCGeV2KPYI5tcXWDDK0mFxBuTj1xpGZmG-dErndEmoveY20fy_o18=w326-h312-n-k-no",
+      "comentarios": [
+        {
+          "id": "9174b2a5-1c27-4165-b41f-213f52988fe0",
+          "nome": "vitor",
+          "texto": "gostei",
+          "nota": 1,
+          "data": "2026-11-27T23:44:21.620Z"
+        },
+        {
+          "id": "afdac0fe-4207-47b0-906b-86adbb238378",
+          "nome": "vitor",
+          "texto": "nao gostei",
+          "nota": 1,
+          "data": "2026-11-27T23:44:28.580Z"
+        },
+        {
+          "id": "f969c039-11c4-4b5e-a84b-911bbfb937b5",
+          "nome": "Thiago Antunes",
+          "texto": "Malditas Ilhas Maldivas S2",
+          "nota": 5,
+          "data": "2026-11-29T22:32:32.608Z"
+        }
+      ],
+      "id": "BjeuqSE4MJA"
+    },
+    {
+      "local": "Monte Fuji",
+      "descricao": "Na \"Terra do Sol Nascente\", a montanha mais alta, com uma linda paisagem, esbanjando grandeza e imponência a todos que podem apreciar sua presença marcante",
+      "tipoAviao": "A Jato",
+      "tempo": 300,
+      "preco": 12000,
+      "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvCsNZYOSTFR-OtKnh1ZdqJymSa0ydaO2td6peVR5HfQ&s=10",
+      "comentarios": [
+        {
+          "id": "459cd0ce-570c-4371-a69e-0aee8fb1c25f",
+          "nome": "V",
+          "texto": "muito irada",
+          "nota": 4,
+          "data": "2026-11-29T02:39:55.196Z"
+        },
+        {
+          "id": "a77b71a6-636f-41a0-964c-f3df0ab7e806",
+          "nome": "Thiago Antunes",
+          "texto": "Não consigo dar mais que 5 estrelas",
+          "nota": 5,
+          "data": "2026-11-29T22:33:40.018Z"
+        }
+      ],
+      "id": "u-JKPh6fquQ"
+    },
+    {
+      "local": "Lagoa dos Patos",
+      "descricao": "Tão imensa que se confunde com o oceano, a Lagoa dos Patos é a maior laguna da América do Sul e um verdadeiro refúgio natural no sul do Brasil. Venha se encantar por esse paraíso escondido!",
+      "tipoAviao": "A Combustão",
+      "tempo": 60,
+      "preco": 750,
+      "imagem": "https://lh3.googleusercontent.com/grass-cs/AABkmLcOvxJcVZkfjDLGJ80nX7_4bjlKmSkAEdbJAZKnoXqyjcE5vFSwlrnr0yWjH22s1ZbWdccj2CgHzozJKzXhYSyx9Q1hej207IP2YvlwkZVa1xgnDW3IDh9ApPXWSIdtv8M5ZS7UKg=w326-h312-n-k-no",
+      "comentarios": [
+        {
+          "id": "d1df6637-f00a-4178-8d5a-8c32a9e9cb55",
+          "nome": "Thiago Antunes",
+          "texto": "Não achei nenhum pato >:(",
+          "nota": 3,
+          "data": "2026-11-29T23:09:42.934Z"
+        }
+      ],
+      "id": "ktV_Y9cehBg"
+    }
+  ],
+  "users": [
+    {
+      "nome": "max",
+      "email": "maxdaniel@gmail.com",
+      "senha": "2802",
+      "id": "Os9Bm3mzM6E"
+    },
+    {
+      "nome": "vitor",
+      "email": "vitorrangel@gmail.com",
+      "senha": "1234",
+      "id": "Lj99Il3dLaw"
+    },
+    {
+      "nome": "Thiago Antunes",
+      "email": "ThiagoAntunes@gmail.com",
+      "senha": "12345",
+      "id": "o34q1zbU-Ys"
+    },
+    {
+      "nome": "Thiago Antunes",
+      "email": "thiagoantunes@gmail.com",
+      "senha": "123456789",
+      "id": "yEGM_8-MM-A"
+    },
+    {
+      "nome": "V",
+      "email": "Vitorchollet4@gmail.com",
+      "senha": "258794613",
+      "id": "UcLvoJNd64Q"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
