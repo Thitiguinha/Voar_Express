@@ -36,8 +36,8 @@
       "local": "Monte Fuji",
       "descricao": "Na \"Terra do Sol Nascente\", a montanha mais alta, com uma linda paisagem, esbanjando grandeza e imponência a todos que podem apreciar sua presença marcante",
       "tipoAviao": "A Jato",
-      "tempo": 300,
-      "preco": 12000,
+      "tempo": 60,
+      "preco": 5300,
       "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvCsNZYOSTFR-OtKnh1ZdqJymSa0ydaO2td6peVR5HfQ&s=10",
       "comentarios": [
         {
@@ -53,6 +53,13 @@
           "texto": "Não consigo dar mais que 5 estrelas",
           "nota": 5,
           "data": "2026-11-29T22:33:40.018Z"
+        },
+        {
+          "id": "5075e4aa-2d11-4bd7-b471-9715cacda496",
+          "nome": "Thiago Antunes",
+          "texto": "Super recomendo muito legal",
+          "nota": 1,
+          "data": "2026-11-29T23:52:49.693Z"
         }
       ],
       "id": "u-JKPh6fquQ"
@@ -71,9 +78,26 @@
           "texto": "Não achei nenhum pato >:(",
           "nota": 3,
           "data": "2026-11-29T23:09:42.934Z"
+        },
+        {
+          "id": "7b1a39c0-7995-4866-97af-98631342d001",
+          "nome": "Thiago Antunes",
+          "texto": "Wuhuuuuu, incrível",
+          "nota": 5,
+          "data": "2026-11-29T23:48:40.971Z"
         }
       ],
       "id": "ktV_Y9cehBg"
+    },
+    {
+      "local": "Parque Nacional de Banff",
+      "descricao": " Primeiro parque nacional do país, com montanhas, geleiras e lagos de água azul-turquesa como Lake Louise e Lago Moraine.",
+      "tipoAviao": "A Jato",
+      "tempo": "120",
+      "preco": 2600,
+      "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxNigSLAuNE717G5mo7TK9fWvagRHuAPIj87b5Fw6GmVTxY8GJhX83E3I&s=10",
+      "comentarios": [],
+      "id": "eerF22WJMhE"
     }
   ],
   "users": [
@@ -106,6 +130,12 @@
       "email": "Vitorchollet4@gmail.com",
       "senha": "258794613",
       "id": "UcLvoJNd64Q"
+    },
+    {
+      "nome": "nicolas",
+      "email": "nicolas@gmail.com",
+      "senha": "1234",
+      "id": "G7eE5FF5o4M"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
